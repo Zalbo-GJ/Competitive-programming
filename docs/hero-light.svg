@@ -27,7 +27,8 @@
   @keyframes d1{0%,100%{transform:translate(0,0)}50%{transform:translate(-80px,40px)}}
   @keyframes d2{0%,100%{transform:translate(0,0)}50%{transform:translate(60px,-40px)}}
   @keyframes pulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(3.4);opacity:0}}
-  @media (prefers-reduced-motion: reduce){*{animation:none!important}.up{opacity:1}}
+  
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}.up{opacity:1}.c0{opacity:1}}
 </style>
 <g clip-path="url(#frame)">
   <rect width="1280" height="560" fill="#ffffff"/>
@@ -44,6 +45,7 @@
   </g>
   <rect x="640" y="60" width="580" height="440" rx="18" fill="none" stroke="#d1d9e0"/>
 </g>
+  
 </g>
 <rect x=".5" y=".5" width="1279" height="559" rx="18" fill="none" stroke="#d1d9e0"/>
 </svg>
